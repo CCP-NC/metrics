@@ -34563,8 +34563,8 @@
             {
                 "path": "/CCP-NC/soprano/issues",
                 "title": "/issues",
-                "count": 3,
-                "uniques": 2
+                "count": 4,
+                "uniques": 3
             },
             {
                 "path": "/CCP-NC/soprano/tree/master/soprano",
@@ -34589,6 +34589,12 @@
                 "title": "/pull/45",
                 "count": 2,
                 "uniques": 1
+            },
+            {
+                "path": "/CCP-NC/soprano/actions",
+                "title": "/actions",
+                "count": 2,
+                "uniques": 2
             }
         ]
     }

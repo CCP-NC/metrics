@@ -8172,3 +8172,126 @@
 2026-11-30 00:09:58,331 - root - INFO - Saving clones data to traffic-stats/make-supercell-clones-combined.json
 2026-11-30 00:09:58,391 - root - INFO - Saving referrers data to traffic-stats/make-supercell-referrers-combined.json
 2026-11-30 00:09:58,461 - root - INFO - Saving paths data to traffic-stats/make-supercell-paths-combined.json
+2026-11-30 12:05:03,333 - root - INFO - Saving clones data to traffic-stats/ml-peg-nmr-clones-combined.json
+2026-11-30 12:05:03,381 - root - INFO - Saving views data to traffic-stats/ml-peg-nmr-views-combined.json
+2026-11-30 12:05:03,457 - root - INFO - Saving referrers data to traffic-stats/ml-peg-nmr-referrers-combined.json
+2026-11-30 12:05:03,458 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:03,502 - root - INFO - Saving paths data to traffic-stats/ml-peg-nmr-paths-combined.json
+2026-11-30 12:05:04,115 - root - INFO - Saving views data to traffic-stats/crystvis-js-views-combined.json
+2026-11-30 12:05:04,201 - root - INFO - Saving clones data to traffic-stats/crystvis-js-clones-combined.json
+2026-11-30 12:05:04,258 - root - INFO - Saving referrers data to traffic-stats/crystvis-js-referrers-combined.json
+2026-11-30 12:05:04,329 - root - INFO - Saving paths data to traffic-stats/crystvis-js-paths-combined.json
+2026-11-30 12:05:04,900 - root - INFO - Saving clones data to traffic-stats/metrics-clones-combined.json
+2026-11-30 12:05:04,915 - root - INFO - Saving views data to traffic-stats/metrics-views-combined.json
+2026-11-30 12:05:05,027 - root - INFO - Saving referrers data to traffic-stats/metrics-referrers-combined.json
+2026-11-30 12:05:05,041 - root - INFO - Saving paths data to traffic-stats/metrics-paths-combined.json
+2026-11-30 12:05:05,640 - root - INFO - Saving clones data to traffic-stats/orgdisord-clones-combined.json
+2026-11-30 12:05:05,668 - root - INFO - Saving views data to traffic-stats/orgdisord-views-combined.json
+2026-11-30 12:05:05,747 - root - INFO - Saving referrers data to traffic-stats/orgdisord-referrers-combined.json
+2026-11-30 12:05:05,777 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:05,777 - root - INFO - Saving paths data to traffic-stats/orgdisord-paths-combined.json
+2026-11-30 12:05:06,444 - root - INFO - Saving views data to traffic-stats/soprano-views-combined.json
+2026-11-30 12:05:06,471 - root - INFO - Saving clones data to traffic-stats/soprano-clones-combined.json
+2026-11-30 12:05:06,557 - root - INFO - Saving referrers data to traffic-stats/soprano-referrers-combined.json
+2026-11-30 12:05:06,595 - root - INFO - Saving paths data to traffic-stats/soprano-paths-combined.json
+2026-11-30 12:05:07,144 - root - INFO - Saving views data to traffic-stats/simpson-docker-views-combined.json
+2026-11-30 12:05:07,156 - root - INFO - Saving clones data to traffic-stats/simpson-docker-clones-combined.json
+2026-11-30 12:05:07,268 - root - INFO - Saving referrers data to traffic-stats/simpson-docker-referrers-combined.json
+2026-11-30 12:05:07,270 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:07,275 - root - INFO - Saving paths data to traffic-stats/simpson-docker-paths-combined.json
+2026-11-30 12:05:07,278 - root - WARNING - Invalid paths data: []
+2026-11-30 12:05:07,851 - root - INFO - Saving views data to traffic-stats/magresview-2-views-combined.json
+2026-11-30 12:05:07,866 - root - INFO - Saving clones data to traffic-stats/magresview-2-clones-combined.json
+2026-11-30 12:05:07,975 - root - INFO - Saving referrers data to traffic-stats/magresview-2-referrers-combined.json
+2026-11-30 12:05:07,978 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:07,999 - root - INFO - Saving paths data to traffic-stats/magresview-2-paths-combined.json
+2026-11-30 12:05:08,584 - root - INFO - Saving clones data to traffic-stats/ccpnc-database-documentation-clones-combined.json
+2026-11-30 12:05:08,586 - root - INFO - Saving views data to traffic-stats/ccpnc-database-documentation-views-combined.json
+2026-11-30 12:05:08,692 - root - INFO - Saving referrers data to traffic-stats/ccpnc-database-documentation-referrers-combined.json
+2026-11-30 12:05:08,693 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:08,718 - root - INFO - Saving paths data to traffic-stats/ccpnc-database-documentation-paths-combined.json
+2026-11-30 12:05:08,719 - root - WARNING - Invalid paths data: []
+2026-11-30 12:05:09,241 - root - INFO - Saving clones data to traffic-stats/pymc-nmr-clones-combined.json
+2026-11-30 12:05:09,251 - root - INFO - Saving views data to traffic-stats/pymc-nmr-views-combined.json
+2026-11-30 12:05:09,354 - root - INFO - Saving paths data to traffic-stats/pymc-nmr-paths-combined.json
+2026-11-30 12:05:09,362 - root - INFO - Saving referrers data to traffic-stats/pymc-nmr-referrers-combined.json
+2026-11-30 12:05:09,920 - root - INFO - Saving clones data to traffic-stats/ccpnc-magres-oasis-clones-combined.json
+2026-11-30 12:05:09,930 - root - INFO - Saving views data to traffic-stats/ccpnc-magres-oasis-views-combined.json
+2026-11-30 12:05:10,030 - root - INFO - Saving referrers data to traffic-stats/ccpnc-magres-oasis-referrers-combined.json
+2026-11-30 12:05:10,032 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:10,043 - root - INFO - Saving paths data to traffic-stats/ccpnc-magres-oasis-paths-combined.json
+2026-11-30 12:05:10,639 - root - INFO - Saving views data to traffic-stats/nomad-oasis-schema-parser-plugin-views-combined.json
+2026-11-30 12:05:10,657 - root - INFO - Saving clones data to traffic-stats/nomad-oasis-schema-parser-plugin-clones-combined.json
+2026-11-30 12:05:10,750 - root - INFO - Saving referrers data to traffic-stats/nomad-oasis-schema-parser-plugin-referrers-combined.json
+2026-11-30 12:05:10,774 - root - INFO - Saving paths data to traffic-stats/nomad-oasis-schema-parser-plugin-paths-combined.json
+2026-11-30 12:05:11,344 - root - INFO - Saving views data to traffic-stats/ccpnc-oasis-app-views-combined.json
+2026-11-30 12:05:11,377 - root - INFO - Saving clones data to traffic-stats/ccpnc-oasis-app-clones-combined.json
+2026-11-30 12:05:11,464 - root - INFO - Saving referrers data to traffic-stats/ccpnc-oasis-app-referrers-combined.json
+2026-11-30 12:05:11,466 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:11,492 - root - INFO - Saving paths data to traffic-stats/ccpnc-oasis-app-paths-combined.json
+2026-11-30 12:05:12,042 - root - INFO - Saving views data to traffic-stats/pynics-views-combined.json
+2026-11-30 12:05:12,066 - root - INFO - Saving clones data to traffic-stats/pynics-clones-combined.json
+2026-11-30 12:05:12,157 - root - INFO - Saving referrers data to traffic-stats/pynics-referrers-combined.json
+2026-11-30 12:05:12,161 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:12,207 - root - INFO - Saving paths data to traffic-stats/pynics-paths-combined.json
+2026-11-30 12:05:12,218 - root - WARNING - Invalid paths data: []
+2026-11-30 12:05:12,756 - root - INFO - Saving views data to traffic-stats/crystcif-parse-views-combined.json
+2026-11-30 12:05:12,802 - root - INFO - Saving clones data to traffic-stats/crystcif-parse-clones-combined.json
+2026-11-30 12:05:12,887 - root - INFO - Saving referrers data to traffic-stats/crystcif-parse-referrers-combined.json
+2026-11-30 12:05:12,889 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:12,916 - root - INFO - Saving paths data to traffic-stats/crystcif-parse-paths-combined.json
+2026-11-30 12:05:13,478 - root - INFO - Saving clones data to traffic-stats/pint_units_add-clones-combined.json
+2026-11-30 12:05:13,491 - root - INFO - Saving views data to traffic-stats/pint_units_add-views-combined.json
+2026-11-30 12:05:13,596 - root - INFO - Saving referrers data to traffic-stats/pint_units_add-referrers-combined.json
+2026-11-30 12:05:13,598 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:13,603 - root - INFO - Saving paths data to traffic-stats/pint_units_add-paths-combined.json
+2026-11-30 12:05:13,604 - root - WARNING - Invalid paths data: []
+2026-11-30 12:05:14,157 - root - INFO - Saving clones data to traffic-stats/ccpnc-database-clones-combined.json
+2026-11-30 12:05:14,186 - root - INFO - Saving views data to traffic-stats/ccpnc-database-views-combined.json
+2026-11-30 12:05:14,280 - root - INFO - Saving referrers data to traffic-stats/ccpnc-database-referrers-combined.json
+2026-11-30 12:05:14,283 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:14,300 - root - INFO - Saving paths data to traffic-stats/ccpnc-database-paths-combined.json
+2026-11-30 12:05:14,916 - root - INFO - Saving clones data to traffic-stats/nomad-parser-magres-clones-combined.json
+2026-11-30 12:05:14,921 - root - INFO - Saving views data to traffic-stats/nomad-parser-magres-views-combined.json
+2026-11-30 12:05:15,030 - root - INFO - Saving referrers data to traffic-stats/nomad-parser-magres-referrers-combined.json
+2026-11-30 12:05:15,033 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:15,039 - root - INFO - Saving paths data to traffic-stats/nomad-parser-magres-paths-combined.json
+2026-11-30 12:05:15,654 - root - INFO - Saving views data to traffic-stats/.github-views-combined.json
+2026-11-30 12:05:15,682 - root - INFO - Saving clones data to traffic-stats/.github-clones-combined.json
+2026-11-30 12:05:15,760 - root - INFO - Saving referrers data to traffic-stats/.github-referrers-combined.json
+2026-11-30 12:05:15,762 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:15,795 - root - INFO - Saving paths data to traffic-stats/.github-paths-combined.json
+2026-11-30 12:05:15,798 - root - WARNING - Invalid paths data: []
+2026-11-30 12:05:16,344 - root - INFO - Saving views data to traffic-stats/dipolar_averages-views-combined.json
+2026-11-30 12:05:16,365 - root - INFO - Saving clones data to traffic-stats/dipolar_averages-clones-combined.json
+2026-11-30 12:05:16,445 - root - INFO - Saving referrers data to traffic-stats/dipolar_averages-referrers-combined.json
+2026-11-30 12:05:16,449 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:16,525 - root - INFO - Saving paths data to traffic-stats/dipolar_averages-paths-combined.json
+2026-11-30 12:05:17,076 - root - INFO - Saving views data to traffic-stats/pspot-site-views-combined.json
+2026-11-30 12:05:17,095 - root - INFO - Saving clones data to traffic-stats/pspot-site-clones-combined.json
+2026-11-30 12:05:17,174 - root - INFO - Saving referrers data to traffic-stats/pspot-site-referrers-combined.json
+2026-11-30 12:05:17,178 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:17,205 - root - INFO - Saving paths data to traffic-stats/pspot-site-paths-combined.json
+2026-11-30 12:05:17,767 - root - INFO - Saving views data to traffic-stats/parse-fmt-views-combined.json
+2026-11-30 12:05:17,784 - root - INFO - Saving clones data to traffic-stats/parse-fmt-clones-combined.json
+2026-11-30 12:05:17,882 - root - INFO - Saving referrers data to traffic-stats/parse-fmt-referrers-combined.json
+2026-11-30 12:05:17,885 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:17,918 - root - INFO - Saving paths data to traffic-stats/parse-fmt-paths-combined.json
+2026-11-30 12:05:17,921 - root - WARNING - Invalid paths data: []
+2026-11-30 12:05:18,478 - root - INFO - Saving views data to traffic-stats/staged-recipes-views-combined.json
+2026-11-30 12:05:18,491 - root - INFO - Saving clones data to traffic-stats/staged-recipes-clones-combined.json
+2026-11-30 12:05:18,584 - root - INFO - Saving referrers data to traffic-stats/staged-recipes-referrers-combined.json
+2026-11-30 12:05:18,586 - root - WARNING - Invalid referrers data: []
+2026-11-30 12:05:18,601 - root - INFO - Saving paths data to traffic-stats/staged-recipes-paths-combined.json
+2026-11-30 12:05:19,152 - root - INFO - Saving clones data to traffic-stats/castepconv-clones-combined.json
+2026-11-30 12:05:19,182 - root - INFO - Saving views data to traffic-stats/castepconv-views-combined.json
+2026-11-30 12:05:19,267 - root - INFO - Saving referrers data to traffic-stats/castepconv-referrers-combined.json
+2026-11-30 12:05:19,289 - root - INFO - Saving paths data to traffic-stats/castepconv-paths-combined.json
+2026-11-30 12:05:19,870 - root - INFO - Saving views data to traffic-stats/magresview-views-combined.json
+2026-11-30 12:05:19,876 - root - INFO - Saving clones data to traffic-stats/magresview-clones-combined.json
+2026-11-30 12:05:19,980 - root - INFO - Saving referrers data to traffic-stats/magresview-referrers-combined.json
+2026-11-30 12:05:19,997 - root - INFO - Saving paths data to traffic-stats/magresview-paths-combined.json
+2026-11-30 12:05:20,569 - root - INFO - Saving clones data to traffic-stats/make-supercell-clones-combined.json
+2026-11-30 12:05:20,583 - root - INFO - Saving views data to traffic-stats/make-supercell-views-combined.json
+2026-11-30 12:05:20,678 - root - INFO - Saving referrers data to traffic-stats/make-supercell-referrers-combined.json
+2026-11-30 12:05:20,697 - root - INFO - Saving paths data to traffic-stats/make-supercell-paths-combined.json

@@ -5353,8 +5353,10 @@ date,registry,package,metric,category,downloads
 2026-12-02,pypi,parse-fmt,python_minor,3.12,1
 2026-12-02,pypi,parse-fmt,python_minor,3.8,1
 2026-12-02,pypi,parse-fmt,python_minor,null,12
+2026-12-02,pypi,parse-fmt,python_minor,,12
 2026-12-02,pypi,parse-fmt,system,Linux,5
 2026-12-02,pypi,parse-fmt,system,null,12
+2026-12-02,pypi,parse-fmt,system,,12
 2026-12-02,pypi,soprano,overall,with_mirrors,903
 2026-12-02,pypi,soprano,overall,without_mirrors,844
 2026-12-02,pypi,soprano,python_minor,3.11,7
@@ -5364,7 +5366,11 @@ date,registry,package,metric,category,downloads
 2026-12-02,pypi,soprano,python_minor,3.8,2
 2026-12-02,pypi,soprano,python_minor,3.9,3
 2026-12-02,pypi,soprano,python_minor,null,2
+2026-12-02,pypi,soprano,python_minor,,2
 2026-12-02,pypi,soprano,system,Linux,842
 2026-12-02,pypi,soprano,system,null,2
+2026-12-02,pypi,soprano,system,,2
 2026-12-03,npm,@ccp-nc/crystcif-parse,overall,all,0
 2026-12-03,npm,@ccp-nc/crystvis-js,overall,all,0
+2026-12-04,npm,@ccp-nc/crystcif-parse,overall,all,0
+2026-12-04,npm,@ccp-nc/crystvis-js,overall,all,0

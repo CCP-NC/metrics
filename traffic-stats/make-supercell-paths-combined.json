@@ -15683,5 +15683,22 @@
                 "uniques": 3
             }
         ]
+    },
+    {
+        "timestamp": "2026-12-06",
+        "data": [
+            {
+                "path": "/CCP-NC/make-supercell",
+                "title": "Overview",
+                "count": 5,
+                "uniques": 5
+            },
+            {
+                "path": "/CCP-NC/make-supercell/blob/master/make-supercell.py",
+                "title": "/blob/master/make-supercell.py",
+                "count": 3,
+                "uniques": 3
+            }
+        ]
     }
 ]

@@ -8530,5 +8530,46 @@
                 "uniques": 1
             }
         ]
+    },
+    {
+        "timestamp": "2026-12-07",
+        "data": [
+            {
+                "path": "/CCP-NC/ccpnc-magres-oasis/pulls",
+                "title": "/pulls",
+                "count": 3,
+                "uniques": 1
+            },
+            {
+                "path": "/CCP-NC/ccpnc-magres-oasis",
+                "title": "Overview",
+                "count": 2,
+                "uniques": 2
+            },
+            {
+                "path": "/CCP-NC/ccpnc-magres-oasis/actions",
+                "title": "/actions",
+                "count": 2,
+                "uniques": 1
+            },
+            {
+                "path": "/CCP-NC/ccpnc-magres-oasis/pull/12",
+                "title": "/pull/12",
+                "count": 2,
+                "uniques": 1
+            },
+            {
+                "path": "/CCP-NC/ccpnc-magres-oasis/actions/runs/25041877898",
+                "title": "/actions/runs/25041877898",
+                "count": 1,
+                "uniques": 1
+            },
+            {
+                "path": "/CCP-NC/ccpnc-magres-oasis/actions/runs/46689832401/job/142794004729",
+                "title": "/actions/runs/46689832401/job/142794004729",
+                "count": 1,
+                "uniques": 1
+            }
+        ]
     }
 ]
